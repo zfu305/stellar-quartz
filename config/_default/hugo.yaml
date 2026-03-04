@@ -5,7 +5,7 @@
 
 # Website name (set in params.yaml under hugoblox.branding.name)
 title: ''
-baseURL: 'https://example.com/' # Website URL
+baseURL: 'https://zfu305.github.io/stellar-quartz/' # Website URL
 
 ############################
 ## LANGUAGE
